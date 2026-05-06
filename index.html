@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOGGLE -->
+<input type="checkbox" id="menu-toggle">
+
+<label for="menu-toggle" class="menu-btn">
+  <i class="fa fa-bars"></i>
+</label>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2 class="logo">WE FIND<br>SERVICE</h2>
+
+    <div class="profile">
+      <img src="./assets/images/businessman.png" alt="">
+    </div>
+
+    <nav>
+      <a href="#"><i class="fa fa-home"></i> Dashboard</a>
+      <a href="#"><i class="fa fa-users"></i> Member Listings</a>
+      <a href="#"><i class="fa fa-upload"></i> Bulk Upload</a>
+      <a href="#"><i class="fa fa-bullhorn"></i> Create Campaign</a>
+      <a href="#"><i class="fa fa-list"></i> Campaign List</a>
+      <a href="#"><i class="fa fa-envelope"></i> Mail List</a>
+      <a href="#"><i class="fa fa-cog"></i> Manage Services</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+
+      <!-- LEFT SIDE -->
+      <div class="left">
+        <div class="icons">
+          <i class="fa fa-bell"></i>
+          <i class="fa fa-envelope"></i>
+          <i class="fa fa-cog"></i>
+        </div>
+        <h2>Overview</h2>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="right">
+        <div class="filters">
+          <button class="filter active">Today</button>
+          <button class="filter">Month</button>
+          <button class="filter">Year</button>
+        </div>
+
+        <i class="fa fa-search search-icon"></i>
+        <button class="logout">Log Out</button>
+      </div>
+
+    </header>
+
+    <!-- CARDS -->
+    <section class="cards">
+      <div class="card blue">
+        <h4>Overall Sale</h4>
+        <h2>1231</h2>
+      </div>
+
+      <div class="card orange">
+        <h4>Overall Visited</h4>
+        <h2>1446</h2>
+      </div>
+
+      <div class="card green">
+        <h4>Overall Growth</h4>
+        <h2>65%</h2>
+      </div>
+    </section>
+
+    <!-- CONTENT -->
+    <section class="content">
+
+      <!-- TOTAL SALE (WITH GRAPH IMAGE) -->
+      <div class="card chart-card">
+        <h3>Total Sale</h3>
+        <img src="https://img.freepik.com/free-vector/gradient-stock-market-concept_23-2149166910.jpg"
+             class="chart-img" alt="graph">
+      </div>
+
+      <!-- USER ACTIVITY -->
+      <div class="card activity-card">
+        <h3>User Activity</h3>
+
+        <div class="user">
+          <div class="avatar">NN</div>
+          <div>
+            <p>User</p>
+            <span>commented • 4 minutes ago</span>
+          </div>
+        </div>
+
+        <div class="user">
+          <div class="avatar">NN</div>
+          <div>
+            <p>User</p>
+            <span>ordered 2 items • 20 minutes ago</span>
+          </div>
+        </div>
+
+        <div class="user">
+          <div class="avatar">NN</div>
+          <div>
+            <p>User</p>
+            <span>ordered item • 30 minutes ago</span>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>
